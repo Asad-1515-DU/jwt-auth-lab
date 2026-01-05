@@ -1,0 +1,27 @@
+{
+  "name": "jwt-auth-lab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "authMiddleware.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Asad-1515-DU/jwt-auth-lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Asad-1515-DU/jwt-auth-lab/issues"
+  },
+  "homepage": "https://github.com/Asad-1515-DU/jwt-auth-lab#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
